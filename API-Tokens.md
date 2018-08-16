@@ -6,3 +6,30 @@ The token must be passed over as a header with the name
 ```
 JLAuthToken
 ```
+
+For example a call to our [Voter Registration](https://github.com/Jeffersons-List/Documentation/wiki/Voter-Registration-API) might look something like this. 
+
+```
+function submitInfo(){
+	$.ajax({
+        type: "POST",
+        url: "https://jeffersonslist.com/api/VoterRegistration/SubmitVoterInfo",
+        contentType: "application/json",
+        dataType: "json",
+        headers: {
+        	"JLAuthToken":"XXXXXXX-TOKEN-XXXXXXXX"
+        },
+        data: JSON.stringify({
+          Email : document.getElementById('email').value,
+          Address : document.getElementById('address').value,
+          City : document.getElementById('city').value,
+          StateAbrev : document.getElementById('state').value,
+          Zip : document.getElementById('zip').value,
+          IsCitizen:true
+        }),
+        success: function( result ) {
+            //Display the result data as needed 
+        }
+	});
+}
+```
