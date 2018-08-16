@@ -34,4 +34,6 @@ function submitInfo(){
 }
 ```
 
+An invalid token will return a `403` HTTP status code and should be handled by the user appropriately. 
+
 To get an access token contact us directly at info@jeffersonslist.com 
