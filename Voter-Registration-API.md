@@ -53,21 +53,28 @@ The API expects this as a JSON body to the POST for example
 You can make a simple AJAX call to the API as follows 
 
 ```
-$.ajax({
+function submitInfo(){
+	$.ajax({
         type: "POST",
         url: "https://jeffersonslist.com/api/VoterRegistration/SubmitVoterInfo",
-        data: {
-          Email:"jefferson@theprez.com",
-          Address:"931 Thomas Jefferson Parkway",
-          City:"Charlottesville",
-          StateAbrev:"VA",
-          Zip:"22902",
-          IsCitizen:true
+        contentType: "application/json",
+        dataType: "json",
+        headers: {
+        	"JLAuthToken":"XXXXXXX-TOKEN-XXXXXXXX"
         },
+        data: JSON.stringify({
+          Email : document.getElementById('email').value,
+          Address : document.getElementById('address').value,
+          City : document.getElementById('city').value,
+          StateAbrev : document.getElementById('state').value,
+          Zip : document.getElementById('zip').value,
+          IsCitizen:true
+        }),
         success: function( result ) {
             //Display the result data as needed 
         }
-});
+	});
+}
 ```
 
 If successful you will get a response in the following format
