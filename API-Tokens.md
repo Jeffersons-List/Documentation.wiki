@@ -33,3 +33,5 @@ function submitInfo(){
 	});
 }
 ```
+
+To get an access token contact us directly at info@jeffersonslist.com 
