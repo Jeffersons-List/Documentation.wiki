@@ -1,10 +1,8 @@
 ### How to use the JeffersonsList Voter Registration API 
 
-JL offers a voter registration api to help individuals get the information they need to register to vote in their home state. The api provides relevant information to the user on how to register in their home state. To use the API follow these instructions. 
-
+JL offers a voter registration api to help individuals get the information they need to register to vote in their home state. The api provides relevant information to the user on how to register in their home state. To use the API follow these instructions. You will need an access token to use the API please [see this documentation first](https://github.com/Jeffersons-List/Documentation/wiki/API-Tokens).
 
 ***
-
 
 The simplest way to provide the information to the user if you do not have a developer on staff or are unsure of how to interact with an API is to provide a link to 
 
