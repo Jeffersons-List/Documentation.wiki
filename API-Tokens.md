@@ -7,7 +7,7 @@ The token must be passed over as a header with the name
 JLAuthToken
 ```
 
-For example a call to our [Voter Registration](https://github.com/Jeffersons-List/Documentation/wiki/Voter-Registration-API) might look something like this. 
+For example a call to our [Voter Registration](https://github.com/Jeffersons-List/Documentation/wiki/Voter-Registration-API) endpoint might look something like this. 
 
 ```
 function submitInfo(){
